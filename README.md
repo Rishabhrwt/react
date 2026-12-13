@@ -28,7 +28,11 @@ A topic-by-topic collection of everything I learned while studying **React.js**.
 | 10 | `10-useState-Advance` | Advanced useState: arrays, objects, updating state |
 | 11 | `11-form-handling` | Forms and controlled inputs |
 | 12 | `12-two-way-binding` | Two-way data binding |
-| 13-16 | _add your folder names here_ | _add topics here_ |
+| 13 | `13-notes-app` | Notes app with add, edit and delete using state |
+| 13 | `13-todo-app` | Todo app with add, delete and mark complete |
+| 14 | `14-localstorage` | Saving and reading data with localStorage |
+| 15 | `15-api-calling` | Fetching data from APIs |
+| 16 | `16-useeffect` | Side effects and data fetching with useEffect |
 | 17 | `17-gallery-project` | Gallery app with API data fetching |
 | 17 | `17-gallery-project-mine` | My own version of the gallery project |
 | 18 | `18-react-router-dom` | Routing basics: Routes, Route, Link |
